@@ -1,0 +1,38 @@
+\
+# Build results
+bin/
+obj/
+out/
+[Aa]rtifacts/
+
+# Visual Studio cache/options directory
+.vs/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Auto-generated files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# JSON data (keep if you want data in repo; otherwise uncomment next line to ignore)
+# *.json
